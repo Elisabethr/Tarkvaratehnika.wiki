@@ -1,9 +1,6 @@
 
 Ostmise ja müümise lehekülg koosneb kolmest iteratsioonist. Iga iteratsioon koosneb ärianalüüsist, süsteemianalüüsist ja arendusest. 
 
-
-Iteratsioonid
-
 ## 1. Iteratsioon - veebilehe mock-up
 
 Teenuseotsija vaated
