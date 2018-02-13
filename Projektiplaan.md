@@ -28,9 +28,9 @@ Kasutaja sisselogimine ja registreerimine
 
 * Registreerimise lehekülje loomine (email, kasutajanimi, parool)
 * Kasutaja autentimine
-* * -veasõnumi kuvamine välja täitmata jätmisel
-* * -veasõnum vale kasutajanime korral
-* * -veasõnum vale parooli korral
+* * veasõnumi kuvamine välja täitmata jätmisel
+* * veasõnum vale kasutajanime korral
+* * veasõnum vale parooli korral
 * Sisselogimislehekülje loomine (email, parool)
 * Teavitussõnumi kuvamine  "Palun logige sisse"
 
