@@ -1,4 +1,3 @@
-PROJEKTIPLAAN
 
 Ostmise ja müümise lehekülg koosneb kolmest iteratsioonist. Iga iteratsioon koosneb ärianalüüsist, süsteemianalüüsist ja arendusest. 
 
