@@ -32,9 +32,9 @@ Kasutaja sisselogimine ja registreerimine
 
 * Registreerimise lehekülje loomine (email, kasutajanimi, parool) - Elisabeth
 * Kasutaja autentimine - Martin
-* -veasõnumi kuvamine välja täitmata jätmisel
-* -veasõnum vale kasutajanime korral
-* -veasõnum vale parooli korral
+-veasõnumi kuvamine välja täitmata jätmisel
+-veasõnum vale kasutajanime korral
+-veasõnum vale parooli korral
 * Sisselogimislehekülje loomine (email, parool) - Elisabeth
 * Teavitussõnumi kuvamine  "Palun logige sisse" - Sepo
 
