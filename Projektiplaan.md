@@ -5,24 +5,24 @@ Ostmise ja müümise lehekülg koosneb kolmest iteratsioonist. Iga iteratsioon k
 
 Teenuseotsija vaated
 
-* Teenuseotsija saab end registreerida kliendiks
 * Teenuseotsija saab osta müügiks pandud esemeid
 * Teenuseotsija näeb teiste poolt müügiks pandud esemeid
 
 Teenusepakkuja vaated
 
-* Teenusepakkuja saab end registreerida kliendiks
 * Teenusepakkuja näeb teiste poolt müügiks pandud esemeid
 * Teenusepakkuja saab panna müügiks esemeid
 
 ## 2. Iteratsioon - Veebilehe tegemine, Backend ja Frontend liidestus
 
-Veebilehe esialgse UI loomine Kliendile
+Veebilehe esialgse UI loomine Kliendile/Teenusepakkujale
 
+* Teenuseotsija saab end registreerida kliendiks
 * Müügiks pandud esemete kuvamine esilehele
 * Müügiks pandud eseme postituse ülesehitus - nimetus, hind, selgitus
 * Postituse looja kasutajanimi ning postituse loomise kellaaja registreerimine
 * Postituse lisamine
+* Teenusepakkuja saab end registreerida kliendiks
 
 Kasutaja sisselogimine ja registreerimine 
 
@@ -39,7 +39,5 @@ Kasutaja sisselogimine ja registreerimine
 
 * Soovitavate toodete nimekiri
 * Veaparandused ja täiendused - hiljem arutamiseks
-
-
 
 
