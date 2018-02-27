@@ -25,4 +25,10 @@ Andmebaasi lisamine ja selle liidestamine(sidumine) backendiga.
 Pealehele müügiksolevate toodete nimekiri.
 Backendile andmete sorteerimine, valimine ja kontrollimine.
 
+## Raport iga liikme tehtud töö kohta:
+
+Elisabeth: pealehe ja toote lisamise lehe html koodi kirjutamine.
+Sepo: pealehe ja toote lisamise lehe html koodi kirjutamine
+Martin: serveri poole loomine
+
 
