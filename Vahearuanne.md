@@ -1,4 +1,4 @@
-# Kasutuslood 
+## Kasutuslood 
 1. iteratsioon
     1) Sisseloginud kasutaja saab veebilehel lisada uusi tooteid.
        1) Veebilehe pealeht, kust saab toote lisamise lehele (4 nädal/ 3h)
@@ -14,6 +14,7 @@
     1) Sisseloginud kasutaja saab müügiks olevaid tooteid osta toote infolehelt.
     2) Uus kasutaja saab ennast lehel kasutajaks registreerida.
 
+## Ülevaade projekti seisust:
 
 Tehtud :
 (27.02.18)
