@@ -27,8 +27,8 @@ Backendile andmete sorteerimine, valimine ja kontrollimine.
 
 ## Raport iga liikme tehtud töö kohta:
 
-Elisabeth: pealehe ja toote lisamise lehe html koodi kirjutamine.
-Sepo: pealehe ja toote lisamise lehe html koodi kirjutamine
-Martin: serveri poole loomine
+* Elisabeth: pealehe ja toote lisamise lehe html koodi kirjutamine.
+* Sepo: pealehe ja toote lisamise lehe html koodi kirjutamine
+* Martin: serveri poole loomine
 
 
